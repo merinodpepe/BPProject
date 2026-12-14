@@ -1,0 +1,86 @@
+{
+  "archivo": "Energy_analysis_Project_PKLR_26-27.pdf",
+  "sha256": "bc6d2e1a016ddf74156903a5f5127e1cab6a0759db94b143c5d0dd7bc7105b93",
+  "generado": "2026-12-14T17:13:17",
+  "tiempo_s": 4.5,
+  "dpi_ocr": 250,
+  "idioma_ocr": "spa",
+  "paginas_total": 6,
+  "paginas_error": 0,
+  "paginas_revisar": 0,
+  "completo": true,
+  "paginas": [
+    {
+      "pagina": 1,
+      "metodo": "texto",
+      "caracteres": 2365,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    },
+    {
+      "pagina": 2,
+      "metodo": "texto",
+      "caracteres": 2541,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    },
+    {
+      "pagina": 3,
+      "metodo": "texto",
+      "caracteres": 2363,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    },
+    {
+      "pagina": 4,
+      "metodo": "texto",
+      "caracteres": 2071,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    },
+    {
+      "pagina": 5,
+      "metodo": "texto",
+      "caracteres": 1026,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    },
+    {
+      "pagina": 6,
+      "metodo": "texto",
+      "caracteres": 694,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    }
+  ]
+}

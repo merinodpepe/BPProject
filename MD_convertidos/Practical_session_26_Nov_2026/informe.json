@@ -1,0 +1,50 @@
+{
+  "archivo": "Practical_session_26_Nov_2026.pdf",
+  "sha256": "24acce439dd0a1003e94dc5cb8a41e849938bbf1bf1712129a5fe81aa47420fc",
+  "generado": "2026-12-14T17:13:21",
+  "tiempo_s": 2.0,
+  "dpi_ocr": 250,
+  "idioma_ocr": "spa",
+  "paginas_total": 3,
+  "paginas_error": 0,
+  "paginas_revisar": 0,
+  "completo": true,
+  "paginas": [
+    {
+      "pagina": 1,
+      "metodo": "texto",
+      "caracteres": 1914,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    },
+    {
+      "pagina": 2,
+      "metodo": "texto",
+      "caracteres": 1189,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    },
+    {
+      "pagina": 3,
+      "metodo": "texto",
+      "caracteres": 813,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    }
+  ]
+}

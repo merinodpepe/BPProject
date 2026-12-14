@@ -1,0 +1,26 @@
+{
+  "archivo": "Combination_Rules_for_VdW.pdf",
+  "sha256": "bb66475d862181ecde9eb71b386920b8f2b8f3f1315b052e3664dbeb70fe000b",
+  "generado": "2026-12-14T17:13:12",
+  "tiempo_s": 1.9,
+  "dpi_ocr": 250,
+  "idioma_ocr": "spa",
+  "paginas_total": 1,
+  "paginas_error": 0,
+  "paginas_revisar": 0,
+  "completo": true,
+  "paginas": [
+    {
+      "pagina": 1,
+      "metodo": "texto",
+      "caracteres": 1074,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "archivo": "FOLDX session 10 Dec.pdf",
+  "sha256": "ccc99b81769bafef1b5b6af1a219061ded7574deaced87727f39bf03970d10ff",
+  "generado": "2026-12-14T17:13:19",
+  "tiempo_s": 2.2,
+  "dpi_ocr": 250,
+  "idioma_ocr": "spa",
+  "paginas_total": 3,
+  "paginas_error": 0,
+  "paginas_revisar": 0,
+  "completo": true,
+  "paginas": [
+    {
+      "pagina": 1,
+      "metodo": "texto",
+      "caracteres": 2075,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    },
+    {
+      "pagina": 2,
+      "metodo": "texto",
+      "caracteres": 2368,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    },
+    {
+      "pagina": 3,
+      "metodo": "texto",
+      "caracteres": 371,
+      "imagenes": 0,
+      "tablas": 0,
+      "tablas_dudosas": 0,
+      "ocr_confianza": null,
+      "revisar_visual": false,
+      "motivos": [],
+      "error": null
+    }
+  ]
+}

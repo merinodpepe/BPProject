@@ -9,3 +9,7 @@ results/foldx/work/
 *.tpr
 \#*
 .pytest_cache/
+
+# contexto local, no se sube
+Prompt_Sonnet_Proyecto.md
+Proyecto_Biofisica.md

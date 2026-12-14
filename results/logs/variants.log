@@ -1,0 +1,731 @@
+ ExecutiveRMSPairs: RMSD =    0.068 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.072 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.058 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.068 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.062 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.080 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.080 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.069 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.018 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.039 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.058 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.039 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.025 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.018 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.028 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.030 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.074 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.079 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.083 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.071 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.034 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.047 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.048 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.026 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.039 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.031 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.038 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.033 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.024 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.009 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.023 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.020 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.024 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.009 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.023 (3 to 3 atoms)
+dG wt A-B = -37.78
+dG wt A-C = -258.48
+32 variantes puntuales de UniProt en la interfaz
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=42.53
+ Rotamer 1/2, strain=42.53
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=47.11
+ Rotamer 1/2, strain=47.11
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=39.03
+ Rotamer 1/2, strain=39.03
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=40.12
+ Rotamer 1/2, strain=40.12
+$ gmx pdb2gmx -f results/variants/L73P/mut_clean.pdb -o results/variants/L73P/mut_fixed.gro -p results/variants/L73P/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/L73P/posre.itp
+$ gmx dump -p results/variants/L73P/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/L73P/mut_amberff results/variants/L73P/mut_topology.txt results/variants/L73P/mut_fixed.gro
+L73P {'ddtotal_AC': 4.7} | in CNSHA2
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=56.38
+ Rotamer 1/2, strain=56.38
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=50.26
+ Rotamer 1/2, strain=50.26
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=51.87
+ Rotamer 1/2, strain=51.87
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=56.02
+ Rotamer 1/2, strain=56.02
+$ gmx pdb2gmx -f results/variants/S80P/mut_clean.pdb -o results/variants/S80P/mut_fixed.gro -p results/variants/S80P/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/S80P/posre.itp
+$ gmx dump -p results/variants/S80P/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/S80P/mut_amberff results/variants/S80P/mut_topology.txt results/variants/S80P/mut_fixed.gro
+S80P {'ddtotal_AC': -1.54} | in CNSHA2
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+$ gmx pdb2gmx -f results/variants/G222A/mut_clean.pdb -o results/variants/G222A/mut_fixed.gro -p results/variants/G222A/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/G222A/posre.itp
+$ gmx dump -p results/variants/G222A/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/G222A/mut_amberff results/variants/G222A/mut_topology.txt results/variants/G222A/mut_fixed.gro
+G222A {'ddtotal_AC': -0.12} | in CNSHA2; Katsushika
+Selected!
+ Mutagenesis: 4 rotamers loaded.
+ Rotamer 2/4, strain=15.28
+ Rotamer 2/4, strain=15.28
+Selected!
+ Mutagenesis: 4 rotamers loaded.
+ Rotamer 1/4, strain=12.06
+ Rotamer 1/4, strain=12.06
+Selected!
+ Mutagenesis: 4 rotamers loaded.
+ Rotamer 1/4, strain=9.87
+ Rotamer 1/4, strain=9.87
+Selected!
+ Mutagenesis: 4 rotamers loaded.
+ Rotamer 1/4, strain=11.97
+ Rotamer 1/4, strain=11.97
+$ gmx pdb2gmx -f results/variants/V320L/mut_clean.pdb -o results/variants/V320L/mut_fixed.gro -p results/variants/V320L/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/V320L/posre.itp
+$ gmx dump -p results/variants/V320L/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/V320L/mut_amberff results/variants/V320L/mut_topology.txt results/variants/V320L/mut_fixed.gro
+V320L {'ddtotal_AC': 10.39} | in CNSHA2; dbSNP:rs549295725
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=61.63
+ Rotamer 1/2, strain=61.63
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=63.15
+ Rotamer 1/2, strain=63.15
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=55.31
+ Rotamer 1/2, strain=55.31
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=61.22
+ Rotamer 1/2, strain=61.22
+$ gmx pdb2gmx -f results/variants/R337P/mut_clean.pdb -o results/variants/R337P/mut_fixed.gro -p results/variants/R337P/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/R337P/posre.itp
+$ gmx dump -p results/variants/R337P/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/R337P/mut_amberff results/variants/R337P/mut_topology.txt results/variants/R337P/mut_fixed.gro
+R337P {'ddtotal_AC': 2.07} | in CNSHA2
+Selected!
+ Mutagenesis: 16 rotamers loaded.
+ Rotamer 5/16, strain=15.10
+ Rotamer 5/16, strain=15.10
+Selected!
+ Mutagenesis: 16 rotamers loaded.
+ Rotamer 5/16, strain=14.11
+ Rotamer 5/16, strain=14.11
+Selected!
+ Mutagenesis: 16 rotamers loaded.
+ Rotamer 5/16, strain=14.30
+ Rotamer 5/16, strain=14.30
+Selected!
+ Mutagenesis: 20 rotamers loaded.
+ Rotamer 4/20, strain=15.49
+ Rotamer 4/20, strain=15.49
+$ gmx pdb2gmx -f results/variants/R337Q/mut_clean.pdb -o results/variants/R337Q/mut_fixed.gro -p results/variants/R337Q/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/R337Q/posre.itp
+$ gmx dump -p results/variants/R337Q/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/R337Q/mut_amberff results/variants/R337Q/mut_topology.txt results/variants/R337Q/mut_fixed.gro
+R337Q {'ddtotal_AC': 3.09} | in CNSHA2; dbSNP:rs1167329263
+Selected!
+ Mutagenesis: 6 rotamers loaded.
+ Rotamer 3/6, strain=30.48
+ Rotamer 3/6, strain=30.48
+Selected!
+ Mutagenesis: 6 rotamers loaded.
+ Rotamer 3/6, strain=29.90
+ Rotamer 3/6, strain=29.90
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 2/7, strain=18.39
+ Rotamer 2/7, strain=18.39
+Selected!
+ Mutagenesis: 6 rotamers loaded.
+ Rotamer 3/6, strain=30.36
+ Rotamer 3/6, strain=30.36
+$ gmx pdb2gmx -f results/variants/D339H/mut_clean.pdb -o results/variants/D339H/mut_fixed.gro -p results/variants/D339H/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/D339H/posre.itp
+$ gmx dump -p results/variants/D339H/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/D339H/mut_amberff results/variants/D339H/mut_topology.txt results/variants/D339H/mut_fixed.gro
+D339H {'ddtotal_AC': 1.23} | in CNSHA2; dbSNP:rs747097960
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+$ gmx pdb2gmx -f results/variants/G341A/mut_clean.pdb -o results/variants/G341A/mut_fixed.gro -p results/variants/G341A/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/G341A/posre.itp
+$ gmx dump -p results/variants/G341A/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/G341A/mut_amberff results/variants/G341A/mut_topology.txt results/variants/G341A/mut_fixed.gro
+G341A {'ddtotal_AC': 802.44} | in CNSHA2; dbSNP:rs1227427396
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 6/7, strain=44.22
+ Rotamer 6/7, strain=44.22
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 7/7, strain=50.26
+ Rotamer 7/7, strain=50.26
+Selected!
+ Mutagenesis: 7 rotamers loaded. ExecutiveRMSPairs: RMSD =    0.020 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.020 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.022 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.017 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.023 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.025 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.028 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.039 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.037 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.016 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.028 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.021 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.016 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.013 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.020 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.028 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.012 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.030 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.030 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.023 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.036 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.044 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.050 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.045 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.054 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.021 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.014 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.017 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.018 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.061 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.048 (4 to 4 atoms)
+
+ Rotamer 7/7, strain=51.74
+ Rotamer 7/7, strain=51.74
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 7/7, strain=51.24
+ Rotamer 7/7, strain=51.24
+$ gmx pdb2gmx -f results/variants/G341D/mut_clean.pdb -o results/variants/G341D/mut_fixed.gro -p results/variants/G341D/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/G341D/posre.itp
+$ gmx dump -p results/variants/G341D/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/G341D/mut_amberff results/variants/G341D/mut_topology.txt results/variants/G341D/mut_fixed.gro
+G341D {'ddtotal_AC': 747.93} | in CNSHA2
+Selected!
+ Mutagenesis: 4 rotamers loaded.
+ Rotamer 2/4, strain=45.57
+ Rotamer 2/4, strain=45.57
+Selected!
+ Mutagenesis: 4 rotamers loaded.
+ Rotamer 2/4, strain=45.90
+ Rotamer 2/4, strain=45.90
+Selected!
+ Mutagenesis: 4 rotamers loaded.
+ Rotamer 2/4, strain=41.47
+ Rotamer 2/4, strain=41.47
+Selected!
+ Mutagenesis: 4 rotamers loaded.
+ Rotamer 2/4, strain=51.98
+ Rotamer 2/4, strain=51.98
+$ gmx pdb2gmx -f results/variants/I342F/mut_clean.pdb -o results/variants/I342F/mut_fixed.gro -p results/variants/I342F/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/I342F/posre.itp
+$ gmx dump -p results/variants/I342F/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/I342F/mut_amberff results/variants/I342F/mut_topology.txt results/variants/I342F/mut_fixed.gro
+I342F {'ddtotal_AC': 0.23} | in CNSHA2
+Selected!
+ Mutagenesis: 12 rotamers loaded.
+ Rotamer 7/12, strain=25.42
+ Rotamer 7/12, strain=25.42
+Selected!
+ Mutagenesis: 12 rotamers loaded.
+ Rotamer 7/12, strain=26.81
+ Rotamer 7/12, strain=26.81
+Selected!
+ Mutagenesis: 9 rotamers loaded.
+ Rotamer 9/9, strain=23.86
+ Rotamer 9/9, strain=23.86
+Selected!
+ Mutagenesis: 12 rotamers loaded.
+ Rotamer 7/12, strain=31.92
+ Rotamer 7/12, strain=31.92
+$ gmx pdb2gmx -f results/variants/K348N/mut_clean.pdb -o results/variants/K348N/mut_fixed.gro -p results/variants/K348N/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/K348N/posre.itp
+$ gmx dump -p results/variants/K348N/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/K348N/mut_amberff results/variants/K348N/mut_topology.txt results/variants/K348N/mut_fixed.gro
+K348N {'ddtotal_AC': 35.31} | in CNSHA2; Kamata
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 4/7, strain=23.89
+ Rotamer 4/7, strain=23.89
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 1/8, strain=23.16
+ Rotamer 1/8, strain=23.16
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 1/7, strain=28.76
+ Rotamer 1/7, strain=28.76
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 1/8, strain=32.49
+ Rotamer 1/8, strain=32.49
+$ gmx pdb2gmx -f results/variants/A352D/mut_clean.pdb -o results/variants/A352D/mut_fixed.gro -p results/variants/A352D/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/A352D/posre.itp
+$ gmx dump -p results/variants/A352D/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/A352D/mut_amberff results/variants/A352D/mut_topology.txt results/variants/A352D/mut_fixed.gro
+A352D {'ddtotal_AC': 144.73} | in CNSHA2; dbSNP:rs1240481888
+Selected!
+ Mutagenesis: 15 rotamers loaded.
+ Rotamer 6/15, strain=41.05
+ Rotamer 6/15, strain=41.05
+Selected!
+ Mutagenesis: 11 rotamers loaded.
+ Rotamer 3/11, strain=44.97
+ Rotamer 3/11, strain=44.97
+Selected!
+ Mutagenesis: 14 rotamers loaded.
+ Rotamer 5/14, strain=40.71
+ Rotamer 5/14, strain=40.71
+Selected!
+ Mutagenesis: 14 rotamers loaded.
+ Rotamer 5/14, strain=39.81
+ Rotamer 5/14, strain=39.81
+$ gmx pdb2gmx -f results/variants/G358E/mut_clean.pdb -o results/variants/G358E/mut_fixed.gro -p results/variants/G358E/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/G358E/posre.itp
+$ gmx dump -p results/variants/G358E/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/G358E/mut_amberff results/variants/G358E/mut_topology.txt results/variants/G358E/mut_fixed.gro
+G358E {'ddtotal_AC': 1556476.86} | in CNSHA2
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 1/3, strain=25.40
+ Rotamer 1/3, strain=25.40
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 2/3, strain=25.20
+ Rotamer 2/3, strain=25.20
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 2/3, strain=26.00
+ Rotamer 2/3, strain=26.00
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 1/3, strain=23.74
+ Rotamer 1/3, strain=23.74
+$ gmx pdb2gmx -f results/variants/R359C/mut_clean.pdb -o results/variants/R359C/mut_fixed.gro -p results/variants/R359C/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/R359C/posre.itp
+$ gmx dump -p results/variants/R359C/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/R359C/mut_amberff results/variants/R359C/mut_topology.txt results/variants/R359C/mut_fixed.gro
+R359C {'ddtotal_AC': 3.93} | in CNSHA2; Aomori; dbSNP:rs138871700
+Selected!
+ Mutagenesis: 6 rotamers loaded.
+ Rotamer 2/6, strain=24.06
+ Rotamer 2/6, strain=24.06
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 2/7, strain=21.06
+ Rotamer 2/7, strain=21.06
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 4/7, strain=16.48
+ Rotamer 4/7, strain=16.48
+Selected!
+ Mutagenesis: 6 rotamers loaded.
+ Rotamer 2/6, strain=23.71
+ Rotamer 2/6, strain=23.71
+$ gmx pdb2gmx -f results/variants/R359H/mut_clean.pdb -o results/variants/R359H/mut_fixed.gro -p results/variants/R359H/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/R359H/posre.itp
+$ gmx dump -p results/variants/R359H/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/R359H/mut_amberff results/variants/R359H/mut_topology.txt results/variants/R359H/mut_fixed.gro
+R359H {'ddtotal_AC': 3.43} | in CNSHA2; dbSNP:rs1376070580
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 4/7, strain=13.66
+ Rotamer 4/7, strain=13.66
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 5/8, strain=18.20
+ Rotamer 5/8, strain=18.20
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 4/7, strain=19.26
+ Rotamer 4/7, strain=19.26
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 4/7, strain=11.55
+ Rotamer 4/7, strain=11.55
+$ gmx pdb2gmx -f results/variants/N361D/mut_clean.pdb -o results/variants/N361D/mut_fixed.gro -p results/variants/N361D/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/N361D/posre.itp
+$ gmx dump -p results/variants/N361D/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/N361D/mut_amberff results/variants/N361D/mut_topology.txt results/variants/N361D/mut_fixed.gro
+N361D {'ddtotal_AC': 0.82} | in CNSHA2; dbSNP:rs765903674
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=44.06
+ Rotamer 1/2, strain=44.06
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=45.49
+ Rotamer 1/2, strain=45.49 ExecutiveRMSPairs: RMSD =    0.057 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.053 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.046 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.038 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.046 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.037 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.028 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.023 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.032 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.025 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.012 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.032 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.030 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.012 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.038 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.035 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.029 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.040 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.025 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.023 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.026 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.020 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.041 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.057 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.043 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.042 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.034 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.052 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.038 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.038 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.033 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.032 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.027 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.028 (4 to 4 atoms)
+
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=45.57
+ Rotamer 1/2, strain=45.57
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 1/2, strain=43.24
+ Rotamer 1/2, strain=43.24
+$ gmx pdb2gmx -f results/variants/L374P/mut_clean.pdb -o results/variants/L374P/mut_fixed.gro -p results/variants/L374P/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/L374P/posre.itp
+$ gmx dump -p results/variants/L374P/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/L374P/mut_amberff results/variants/L374P/mut_topology.txt results/variants/L374P/mut_fixed.gro
+L374P {'ddtotal_AC': 0.12} | in CNSHA2
+Selected!
+ Mutagenesis: 12 rotamers loaded.
+ Rotamer 6/12, strain=14.96
+ Rotamer 6/12, strain=14.96
+Selected!
+ Mutagenesis: 12 rotamers loaded.
+ Rotamer 6/12, strain=14.59
+ Rotamer 6/12, strain=14.59
+Selected!
+ Mutagenesis: 12 rotamers loaded.
+ Rotamer 6/12, strain=15.23
+ Rotamer 6/12, strain=15.23
+Selected!
+ Mutagenesis: 12 rotamers loaded.
+ Rotamer 6/12, strain=13.06
+ Rotamer 6/12, strain=13.06
+$ gmx pdb2gmx -f results/variants/T384M/mut_clean.pdb -o results/variants/T384M/mut_fixed.gro -p results/variants/T384M/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/T384M/posre.itp
+$ gmx dump -p results/variants/T384M/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/T384M/mut_amberff results/variants/T384M/mut_topology.txt results/variants/T384M/mut_fixed.gro
+T384M {'ddtotal_AC': -2.59} | in CNSHA2; Tokyo/Beirut; no conformational change; dbSNP:rs7
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 7/8, strain=28.16
+ Rotamer 7/8, strain=28.16
+Selected!
+ Mutagenesis: 9 rotamers loaded.
+ Rotamer 1/9, strain=34.19
+ Rotamer 1/9, strain=34.19
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 8/8, strain=32.88
+ Rotamer 8/8, strain=32.88
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 7/8, strain=30.75
+ Rotamer 7/8, strain=30.75
+$ gmx pdb2gmx -f results/variants/R385W/mut_clean.pdb -o results/variants/R385W/mut_fixed.gro -p results/variants/R385W/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/R385W/posre.itp
+$ gmx dump -p results/variants/R385W/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/R385W/mut_amberff results/variants/R385W/mut_topology.txt results/variants/R385W/mut_fixed.gro
+R385W {'ddtotal_AC': 4346.45} | in CNSHA2
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+$ gmx pdb2gmx -f results/variants/E387G/mut_clean.pdb -o results/variants/E387G/mut_fixed.gro -p results/variants/E387G/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/E387G/posre.itp
+$ gmx dump -p results/variants/E387G/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/E387G/mut_amberff results/variants/E387G/mut_topology.txt results/variants/E387G/mut_fixed.gro
+E387G {'ddtotal_AC': 3.1} | in CNSHA2
+Selected!
+ Mutagenesis: 11 rotamers loaded.
+ Rotamer 4/11, strain=29.94
+ Rotamer 4/11, strain=29.94
+Selected!
+ Mutagenesis: 11 rotamers loaded.
+ Rotamer 4/11, strain=33.67
+ Rotamer 4/11, strain=33.67
+Selected!
+ Mutagenesis: 11 rotamers loaded.
+ Rotamer 5/11, strain=34.03
+ Rotamer 5/11, strain=34.03
+Selected!
+ Mutagenesis: 11 rotamers loaded.
+ Rotamer 4/11, strain=35.01
+ Rotamer 4/11, strain=35.01
+$ gmx pdb2gmx -f results/variants/D390N/mut_clean.pdb -o results/variants/D390N/mut_fixed.gro -p results/variants/D390N/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/D390N/posre.itp
+$ gmx dump -p results/variants/D390N/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/D390N/mut_amberff results/variants/D390N/mut_topology.txt results/variants/D390N/mut_fixed.gro
+D390N {'ddtotal_AC': -0.04} | in CNSHA2; Mantova; almost complete inactivation; dbSNP:rs14
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 2/2, strain=31.06
+ Rotamer 2/2, strain=31.06
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 2/2, strain=32.77
+ Rotamer 2/2, strain=32.77
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 2/2, strain=30.64
+ Rotamer 2/2, strain=30.64
+Selected!
+ Mutagenesis: 2 rotamers loaded.
+ Rotamer 2/2, strain=30.51
+ Rotamer 2/2, strain=30.51
+$ gmx pdb2gmx -f results/variants/A392T/mut_clean.pdb -o results/variants/A392T/mut_fixed.gro -p results/variants/A392T/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/A392T/posre.itp
+$ gmx dump -p results/variants/A392T/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/A392T/mut_amberff results/variants/A392T/mut_topology.txt results/variants/A392T/mut_fixed.gro
+A392T {'ddtotal_AC': 253.08} | in CNSHA2; dbSNP:rs1403323591
+Selected!
+ Mutagenesis: 20 rotamers loaded.
+ Rotamer 20/20, strain=29.17
+ Rotamer 20/20, strain=29.17
+Selected!
+ Mutagenesis: 19 rotamers loaded.
+ Rotamer 10/19, strain=29.74
+ Rotamer 10/19, strain=29.74
+Selected!
+ Mutagenesis: 19 rotamers loaded.
+ Rotamer 6/19, strain=40.87
+ Rotamer 6/19, strain=40.87
+Selected!
+ Mutagenesis: 19 rotamers loaded.
+ Rotamer 13/19, strain=37.82
+ Rotamer 13/19, strain=37.82
+$ gmx pdb2gmx -f results/variants/N393K/mut_clean.pdb -o results/variants/N393K/mut_fixed.gro -p results/variants/N393K/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/N393K/posre.itp
+$ gmx dump -p results/variants/N393K/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/N393K/mut_amberff results/variants/N393K/mut_topology.txt results/variants/N393K/mut_fixed.gro
+N393K {'ddtotal_AC': 7488.92} | in CNSHA2; dbSNP:rs1168490341
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 1/3, strain=32.60
+ Rotamer 1/3, strain=32.60
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 1/3, strain=32.59
+ Rotamer 1/3, strain=32.59
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 1/3, strain=32.70
+ Rotamer 1/3, strain=32.70
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 1/3, strain=29.15
+ Rotamer 1/3, strain=29.15
+$ gmx pdb2gmx -f results/variants/N393S/mut_clean.pdb -o results/variants/N393S/mut_fixed.gro -p results/variants/N393S/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/N393S/posre.itp
+$ gmx dump -p results/variants/N393S/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/N393S/mut_amberff results/variants/N393S/mut_topology.txt results/variants/N393S/mut_fixed.gro
+N393S {'ddtotal_AC': -0.34} | in CNSHA2; Paris; dbSNP:rs776594413
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library. ExecutiveRMSPairs: RMSD =    0.032 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.025 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.018 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.031 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.049 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.047 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.023 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.023 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.017 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.010 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.020 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.028 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.030 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.025 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.016 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.024 (3 to 3 atoms)
+ ExecutiveRMSPairs: RMSD =    0.031 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.029 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.028 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.030 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.041 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.046 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.041 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.034 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.024 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.026 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.030 (4 to 4 atoms)
+ ExecutiveRMSPairs: RMSD =    0.035 (4 to 4 atoms)
+
+$ gmx pdb2gmx -f results/variants/E427A/mut_clean.pdb -o results/variants/E427A/mut_fixed.gro -p results/variants/E427A/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/E427A/posre.itp
+$ gmx dump -p results/variants/E427A/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/E427A/mut_amberff results/variants/E427A/mut_topology.txt results/variants/E427A/mut_fixed.gro
+E427A {'ddtotal_AC': 20.86} | in CNSHA2
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 5/8, strain=21.23
+ Rotamer 5/8, strain=21.23
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 3/8, strain=23.76
+ Rotamer 3/8, strain=23.76
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 5/8, strain=27.97
+ Rotamer 5/8, strain=27.97
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 5/8, strain=25.35
+ Rotamer 5/8, strain=25.35
+$ gmx pdb2gmx -f results/variants/E427D/mut_clean.pdb -o results/variants/E427D/mut_fixed.gro -p results/variants/E427D/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/E427D/posre.itp
+$ gmx dump -p results/variants/E427D/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/E427D/mut_amberff results/variants/E427D/mut_topology.txt results/variants/E427D/mut_fixed.gro
+E427D {'ddtotal_AC': 15.57} | in CNSHA2
+Selected!
+ Mutagenesis: 1 rotamers loaded.
+ Rotamer 1/1, strain=19.50
+ Rotamer 1/1, strain=19.50
+Selected!
+ Mutagenesis: 1 rotamers loaded.
+ Rotamer 1/1, strain=22.61
+ Rotamer 1/1, strain=22.61
+Selected!
+ Mutagenesis: 1 rotamers loaded.
+ Rotamer 1/1, strain=23.82
+ Rotamer 1/1, strain=23.82
+Selected!
+ Mutagenesis: 1 rotamers loaded.
+ Rotamer 1/1, strain=22.57
+ Rotamer 1/1, strain=22.57
+$ gmx pdb2gmx -f results/variants/A431T/mut_clean.pdb -o results/variants/A431T/mut_fixed.gro -p results/variants/A431T/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/A431T/posre.itp
+$ gmx dump -p results/variants/A431T/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/A431T/mut_amberff results/variants/A431T/mut_topology.txt results/variants/A431T/mut_fixed.gro
+A431T {'ddtotal_AC': 439.61} | in CNSHA2; dbSNP:rs762591322
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 7/8, strain=39.63
+ Rotamer 7/8, strain=39.63
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 8/8, strain=57.64
+ Rotamer 8/8, strain=57.64
+Selected!
+ Mutagenesis: 7 rotamers loaded.
+ Rotamer 7/7, strain=36.45
+ Rotamer 7/7, strain=36.45
+Selected!
+ Mutagenesis: 8 rotamers loaded.
+ Rotamer 1/8, strain=59.83
+ Rotamer 1/8, strain=59.83
+$ gmx pdb2gmx -f results/variants/G458D/mut_clean.pdb -o results/variants/G458D/mut_fixed.gro -p results/variants/G458D/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/G458D/posre.itp
+$ gmx dump -p results/variants/G458D/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/G458D/mut_amberff results/variants/G458D/mut_topology.txt results/variants/G458D/mut_fixed.gro
+G458D {'ddtotal_AB': 762.04} | in CNSHA2; dbSNP:rs755522396
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+Selected!
+ Mutagenesis: no rotamers found in library.
+$ gmx pdb2gmx -f results/variants/A468G/mut_clean.pdb -o results/variants/A468G/mut_fixed.gro -p results/variants/A468G/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/A468G/posre.itp
+$ gmx dump -p results/variants/A468G/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/A468G/mut_amberff results/variants/A468G/mut_topology.txt results/variants/A468G/mut_fixed.gro
+A468G {'ddtotal_AB': 0.17} | in CNSHA2; dbSNP:rs750540943
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 2/3, strain=22.39
+ Rotamer 2/3, strain=22.39
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 2/3, strain=23.08
+ Rotamer 2/3, strain=23.08
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 2/3, strain=22.03
+ Rotamer 2/3, strain=22.03
+Selected!
+ Mutagenesis: 3 rotamers loaded.
+ Rotamer 2/3, strain=23.93
+ Rotamer 2/3, strain=23.93
+$ gmx pdb2gmx -f results/variants/A468V/mut_clean.pdb -o results/variants/A468V/mut_fixed.gro -p results/variants/A468V/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/A468V/posre.itp
+$ gmx dump -p results/variants/A468V/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/A468V/mut_amberff results/variants/A468V/mut_topology.txt results/variants/A468V/mut_fixed.gro
+A468V {'ddtotal_AB': -0.28} | in CNSHA2; Hadano
+Selected!
+ Mutagenesis: 9 rotamers loaded.
+ Rotamer 4/9, strain=17.71
+ Rotamer 4/9, strain=17.71
+Selected!
+ Mutagenesis: 9 rotamers loaded.
+ Rotamer 4/9, strain=15.93
+ Rotamer 4/9, strain=15.93
+Selected!
+ Mutagenesis: 9 rotamers loaded.
+ Rotamer 4/9, strain=19.82
+ Rotamer 4/9, strain=19.82
+Selected!
+ Mutagenesis: 9 rotamers loaded.
+ Rotamer 4/9, strain=19.00
+ Rotamer 4/9, strain=19.00
+$ gmx pdb2gmx -f results/variants/N566K/mut_clean.pdb -o results/variants/N566K/mut_fixed.gro -p results/variants/N566K/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/N566K/posre.itp
+$ gmx dump -p results/variants/N566K/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/N566K/mut_amberff results/variants/N566K/mut_topology.txt results/variants/N566K/mut_fixed.gro
+N566K {'ddtotal_AB': 39.97} | in CNSHA2
+Selected!
+ Mutagenesis: 14 rotamers loaded.
+ Rotamer 5/14, strain=8.40
+ Rotamer 5/14, strain=8.40
+Selected!
+ Mutagenesis: 14 rotamers loaded.
+ Rotamer 3/14, strain=16.69
+ Rotamer 3/14, strain=16.69
+Selected!
+ Mutagenesis: 14 rotamers loaded.
+ Rotamer 5/14, strain=8.21
+ Rotamer 5/14, strain=8.21
+Selected!
+ Mutagenesis: 14 rotamers loaded.
+ Rotamer 4/14, strain=10.00
+ Rotamer 4/14, strain=10.00
+$ gmx pdb2gmx -f results/variants/R569Q/mut_clean.pdb -o results/variants/R569Q/mut_fixed.gro -p results/variants/R569Q/mut_p2g.top -ff amber99sb-ildn -water none -ignh -chainsep id -merge no -i results/variants/R569Q/posre.itp
+$ gmx dump -p results/variants/R569Q/mut_p2g.top
+$ /home/pepe/miniconda3/envs/bpproj/bin/python /home/pepe/Escritorio/01_Universidad/CUATRI5/Biofísica/Laboratori/Proyecto_programacion/BPProject/scripts/prepare_files_from_gromacs.py --output_prefix results/variants/R569Q/mut_amberff results/variants/R569Q/mut_topology.txt results/variants/R569Q/mut_fixed.gro
+R569Q {'ddtotal_AB': 5.31} | in CNSHA2; dbSNP:rs61755431

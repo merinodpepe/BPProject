@@ -1,0 +1,25 @@
+dG(wt) B-D = -321.95 kcal/mol; 154 residuos de interfaz
+residuo        ddG    elec     vdw    solv
+D:PHE350      17.63    0.12    9.05    8.46
+B:PHE350      17.30    0.10    8.68    8.52
+D:LYS348      16.59   16.95    5.64   -6.01
+B:LYS348      16.18   16.78    5.35   -5.94
+D:ARG385      13.11   12.61   11.38  -10.87
+B:ILE78       11.53    0.20    8.58    2.76
+D:ILE78       11.43    0.20    8.64    2.58
+B:GLU427      11.16    6.93    4.36   -0.13
+D:GLU427      10.76    7.42    3.61   -0.27
+B:ARG385      10.21   11.93    9.17  -10.89
+B:LEU70        8.18    0.28    6.56    1.34
+D:LYS321       8.06    8.34    3.25   -3.53
+B:LYS321       7.90    8.20    3.32   -3.62
+D:LEU70        7.62    0.26    6.09    1.28
+B:LEU351       6.98    0.29    7.29   -0.60
+  ...
+  Ala mejora la interaccion (ddG<0; suele indicar clash o penalizacion de solvatacion):
+B:GLN436      -0.87   -1.38    3.36   -2.85
+D:GLN436      -1.05   -1.40    3.38   -3.03
+B:MET420      -1.23   -0.01   -1.85    0.63
+B:GLU347     -36.79    0.75  -37.41   -0.13
+D:GLU347     -46.63    0.95  -47.23   -0.34
+Spearman(E_res directa, ddG_ala) = -0.86 (p=1.9e-38, n=127)

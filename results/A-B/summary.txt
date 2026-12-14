@@ -1,0 +1,53 @@
+Interaccion A-B  (sigma: arithmetic, corte interfaz 5.5 A)
+  elec     -19.11 kcal/mol
+  vdw      -92.06
+  solv      73.39
+  TOTAL    -37.78
+
+Residuos de interfaz (<5.5 A): 79 de 1008; energia en interfaz = -24.37 (64.5% del total)
+  corte  3.5 A:  41 residuos, E =    27.63 ( -73.1%)
+  corte  4.0 A:  56 residuos, E =    -4.42 (  11.7%)
+  corte  4.5 A:  64 residuos, E =   -16.37 (  43.3%)
+  corte  5.0 A:  72 residuos, E =   -21.65 (  57.3%)
+  corte  5.5 A:  79 residuos, E =   -24.37 (  64.5%)
+  corte  6.0 A:  87 residuos, E =   -27.60 (  73.1%)
+  corte  7.0 A: 114 residuos, E =   -31.23 (  82.7%)
+  corte  8.0 A: 131 residuos, E =   -33.25 (  88.0%)
+  corte 10.0 A: 164 residuos, E =   -34.92 (  92.4%)
+
+Interfaz por energia (|E_res| >= 0.5 kcal/mol): 65 residuos; solapan con la de distancia: 63 (Jaccard 0.78); de los 79 de distancia, 63 (80%) pasan el umbral; 2 residuos fuera del corte superan el umbral
+Spearman(-distancia minima, |E_res|) sobre todos los residuos: rho=0.71 (p=4.6e-158)
+
+Interacciones residuo-residuo mas favorables (elec+vdw):
+  A:ARG442  - B:GLU461    -7.27  salt-bridge+H-bond
+  A:GLU461  - B:ARG442    -5.75  salt-bridge
+  A:ARG443  - B:GLU439    -5.11  salt-bridge+H-bond
+  A:GLU439  - B:ARG443    -4.90  salt-bridge+H-bond
+  A:GLU453  - B:LYS465    -4.79  other/vdW
+  A:ASP67   - B:ARG443    -4.30  salt-bridge+H-bond
+  A:LYS465  - B:GLU453    -4.26  other/vdW
+  A:ARG443  - B:ASP67     -4.11  salt-bridge+H-bond
+  A:MET568  - B:MET568    -3.97  H-bond+hydrophobic
+  A:LEU447  - B:LYS465    -3.68  other/vdW
+  A:LYS465  - B:LEU447    -3.28  other/vdW
+  A:PRO446  - B:LYS465    -2.87  H-bond
+  A:GLU439  - B:ARG442    -2.67  other/vdW
+  A:GLU461  - B:ILE457    -2.67  other/vdW
+  A:LYS465  - B:SER448    -2.63  H-bond
+
+Residuos de interfaz mas relevantes (E_total):
+  A:VAL454  elec   0.05 vdw  -4.70 solv  -1.22  total  -5.88
+  B:VAL454  elec   0.05 vdw  -4.53 solv  -1.23  total  -5.71
+  B:MET568  elec  -1.29 vdw  -3.82 solv   0.20  total  -4.90
+  A:MET568  elec  -1.29 vdw  -3.72 solv   0.21  total  -4.80
+  B:LEU447  elec  -0.30 vdw  -2.82 solv  -1.45  total  -4.57
+  A:ILE457  elec   0.09 vdw  -3.45 solv  -0.94  total  -4.31
+  A:LYS465  elec  -2.82 vdw  -6.06 solv   4.65  total  -4.22
+  B:ILE457  elec   0.08 vdw  -3.26 solv  -0.94  total  -4.12
+  B:ARG569  elec  -0.14 vdw  -3.02 solv  -0.67  total  -3.83
+  A:ILE567  elec  -0.15 vdw  -2.90 solv  -0.67  total  -3.72
+  B:ASN566  elec  -2.00 vdw   0.60 solv   4.92  total   3.52
+  B:ARG449  elec  -1.60 vdw  -3.31 solv   8.50  total   3.59
+  A:ARG449  elec  -2.02 vdw  -2.51 solv  10.01  total   5.48
+  A:ARG442  elec   6.55 vdw  19.89 solv   8.52  total  34.96
+  B:ARG442  elec   6.95 vdw  20.28 solv   8.19  total  35.42

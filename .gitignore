@@ -1,0 +1,11 @@
+NACCESS/
+__pycache__/
+*.pyc
+results/prep/*
+!results/prep/2vgb_amberff.vdwprm
+!results/prep/README.md
+results/variants/*/
+results/foldx/work/
+*.tpr
+\#*
+.pytest_cache/

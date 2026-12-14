@@ -1,0 +1,13 @@
+name: bpproj
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - biopython
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - gromacs
+  - pymol-open-source
+  - tcsh        # NACCESS es un script csh
+  - pytest
